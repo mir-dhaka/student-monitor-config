@@ -1,0 +1,14 @@
+{
+  "globalEnabled": true,
+  "defaultInterval": 60,
+  "uploadEnabled": true,
+
+  "devices": {
+    "student-laptop-01": {
+      "enabled": true,
+      "interval": 30,
+      "blockUrls": ["facebook", "roblox"],
+      "blockProcesses": ["chrome"]
+    }
+  }
+}
